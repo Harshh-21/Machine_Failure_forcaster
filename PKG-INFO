@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ml10-failure-forecaster
+Version: 0.1.0
+Summary: Offline synthetic machine failure forecasting workshop project
+Requires-Python: >=3.10
+Requires-Dist: numpy>=2.0
+Requires-Dist: pandas>=2.2
+Requires-Dist: scikit-learn>=1.5
+Requires-Dist: lightgbm>=4.5
+Requires-Dist: shap>=0.46
+Requires-Dist: streamlit>=1.40
